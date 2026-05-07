@@ -1,0 +1,15 @@
+# Personal config — must never be committed
+config.json
+*.log
+*.sock
+
+# Editor / OS junk
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*~
+
+# Backups
+*.bak
+*.bak.*
